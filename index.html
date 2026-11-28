@@ -1,123 +1,153 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Village Map to AutoCAD, SHP, KML | Land Surveyors in Bhopal</title>
-<meta name="description" content="Village cadastral maps and khasra maps in AutoCAD (DWG), Shapefile (SHP) and Google Earth (KML), plus satellite khasra maps and land surveys. Maps for 13 states, based in Bhopal, Madhya Pradesh.">
-<meta name="keywords" content="khasra map, village map DWG, bhu naksha, cadastral map, shapefile, KML, land survey Bhopal">
+<meta name="description" content="Village cadastral maps and khasra maps in AutoCAD (DWG), Shapefile (SHP) and Google Earth (KML), satellite khasra maps and land surveys. Maps for 13 states, based in Bhopal, Madhya Pradesh.">
 <meta property="og:title" content="Adarsh Land Surveyors, Bhopal: Village Maps in DWG, SHP, KML">
-<meta property="og:description" content="Georeferenced khasra and village maps, satellite khasra maps, DGPS and land surveys across Madhya Pradesh.">
+<meta property="og:description" content="Georeferenced khasra and village maps, satellite khasra maps, DGPS and land surveys.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Adarsh Construction Services & Land Surveyors","telephone":"+918319479632","email":"adconsts@gmail.com","address":{"@type":"PostalAddress","streetAddress":"S-1 Maya Enclave, Nabibagh, Berasia Road","addressLocality":"Bhopal","addressRegion":"Madhya Pradesh","addressCountry":"IN"}}</script>
 <style>
-:root{--bg:#f7f8fa;--card:#fff;--text:#14213d;--muted:#5a6478;--accent:#0b7a53;--accent2:#e8f5ef;--line:#dde2ea;--hero:#0f2a4a;--herot:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1420;--card:#16202f;--text:#e8edf5;--muted:#9aa6ba;--accent:#3ddc97;--accent2:#12301f;--line:#26334a;--hero:#081426}}
-:root[data-theme="dark"]{--bg:#0d1420;--card:#16202f;--text:#e8edf5;--muted:#9aa6ba;--accent:#3ddc97;--accent2:#12301f;--line:#26334a;--hero:#081426}
-*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+:root{--bg:#f6f8fb;--card:#fff;--text:#12203a;--muted:#5a6478;--ac:#0b7a53;--ac2:#e6f5ee;--line:#dce2ec;--hero:#0c2340;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1320;--card:#152033;--text:#e8edf5;--muted:#9aa6ba;--ac:#3ddc97;--ac2:#10301f;--line:#25324a;--hero:#07111f}}
+:root[data-theme="dark"]{--bg:#0b1320;--card:#152033;--text:#e8edf5;--muted:#9aa6ba;--ac:#3ddc97;--ac2:#10301f;--line:#25324a;--hero:#07111f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.w{max-width:1000px;margin:0 auto;padding:0 18px}
-header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);z-index:5}
-header .w{display:flex;align-items:center;justify-content:space-between;height:56px}
-header b{font-size:15px}nav a{margin-left:14px;color:var(--muted);text-decoration:none;font-size:14px}
-.hero{background:var(--hero);color:var(--herot);padding:48px 0 40px}
-.hero h1{font-size:clamp(26px,6vw,40px);line-height:1.2;margin:0 0 12px}
-.hero p{max-width:620px;opacity:.9;margin:0 0 20px}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;border:0;font-size:16px;cursor:pointer;margin:0 8px 8px 0}
-.btn.o{background:transparent;border:1px solid currentColor;color:inherit}
-.hero .btn{background:#2fbf84;color:#04210f}.hero .btn.o{background:transparent;color:#fff}
-section{padding:40px 0}h2{font-size:24px;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 20px}
+.w{max-width:1040px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);z-index:9}
+header .w{display:flex;align-items:center;justify-content:space-between;height:58px;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--text);text-decoration:none}
+.brand img{height:36px;width:auto}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{padding:6px 10px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:14px;white-space:nowrap}
+nav a.on{background:var(--ac2);color:var(--ac);font-weight:600}
+.hero{background:var(--hero);color:#fff;padding:46px 0 36px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:36px 36px}
+.hero .w{position:relative}
+.hero h1{font-size:clamp(26px,6vw,42px);line-height:1.18;margin:0 0 12px}.hero h1 em{color:#3ddc97;font-style:normal}
+.hero p{max-width:600px;opacity:.9;margin:0 0 20px}
+.btn{display:inline-block;background:var(--ac);color:#fff;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;border:0;font-size:16px;cursor:pointer;margin:0 8px 8px 0}
+.hero .btn{background:#2fbf84;color:#04210f}.btn.o{background:transparent;border:1px solid currentColor;color:inherit}.hero .btn.o{background:transparent;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.stats div{background:rgba(255,255,255,.08);border-radius:10px;padding:10px;text-align:center}
+.stats b{display:block;font-size:24px;color:#3ddc97}.stats span{font-size:12px;opacity:.85}
+section{padding:40px 0}h2{font-size:25px;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 20px}
 .g{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.c h3{margin:0 0 6px;font-size:17px}.c p{margin:0;color:var(--muted);font-size:15px}
-.tag{display:inline-block;background:var(--accent2);color:var(--accent);border-radius:6px;padding:2px 9px;font-size:13px;font-weight:600;margin:0 6px 6px 0}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;transition:transform .2s,box-shadow .2s}
+.c:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.1)}
+.c h3{margin:0 0 6px;font-size:17px}.c p{margin:0;color:var(--muted);font-size:15px}.ic{font-size:26px}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.in{opacity:1;transform:none}
+.tag{display:inline-block;background:var(--ac2);color:var(--ac);border-radius:6px;padding:3px 10px;font-size:13px;font-weight:600;margin:0 6px 6px 0}
+.cmp{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:5/3;user-select:none;background:#3a5a2e}
+.cmp svg{position:absolute;inset:0;width:100%;height:100%}
+#ov{clip-path:inset(0 0 0 50%)}
+.hd{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;pointer-events:none}
+.hd:after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;color:#000;text-align:center;line-height:34px;font-weight:700}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.lb{position:absolute;top:8px;font-size:12px;background:rgba(0,0,0,.6);color:#fff;padding:2px 8px;border-radius:6px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 16px;border-radius:999px;font:inherit;cursor:pointer}
+.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+#tp{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;min-height:110px}
+.dl{display:flex;gap:14px;flex-wrap:wrap}.dl .c{flex:1 1 240px;text-align:center}
+.dl a.btn{margin:10px 0 0}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 14px 56px;position:relative}
-.steps li:before{content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:30px;font-weight:700}
+.steps li:before{content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;text-align:center;line-height:30px;font-weight:700}
 details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0;color:var(--muted)}
 form{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:12px}
 label{font-size:14px;font-weight:600;display:grid;gap:4px}
 input,select,textarea{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);width:100%}
-.fm label{display:inline-flex;grid-auto-flow:column;align-items:center;gap:6px;font-weight:400;margin-right:12px}.fm input{width:auto}
+.ch{display:flex;gap:8px;flex-wrap:wrap}.ch span{padding:6px 14px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-size:14px}
+.ch span.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 .note{font-size:13px;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Adarsh Construction Services & Land Surveyors","telephone":"+918319479632","email":"adconsts@gmail.com","address":{"@type":"PostalAddress","streetAddress":"S-1 Maya Enclave, Nabibagh, Berasia Road","addressLocality":"Bhopal","addressRegion":"Madhya Pradesh","addressCountry":"IN"}}</script>
-</head>
-<body>
-<header><div class="w"><b>🗺️ Adarsh Land Surveyors</b><nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav></div></header>
-
-<div class="hero"><div class="w">
-<h1>Village maps in AutoCAD, Shapefile and Google Earth</h1>
-<p>We turn Bhu Naksha PDFs into georeferenced, editable maps with khasra numbers and area tables, and place khasra boundaries on satellite imagery. Based in Bhopal, with maps available for 13 states.</p>
-<a class="btn" href="#contact">Get a quote</a><a class="btn o" href="#services">See services</a>
+footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);font-size:14px}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:grid;gap:8px;z-index:9}
+.fab a{width:48px;height:48px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;text-decoration:none;font-size:22px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.fab a.t{background:var(--ac)}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<header><div class="w"><a class="brand" href="#top"><img src="images/logo.png" alt="Adarsh logo" onerror="this.style.display='none'"><span>Adarsh Land Surveyors</span></a>
+<nav id="nv"><a href="#services">Services</a><a href="#demo">Demo</a><a href="#formats">Formats</a><a href="#samples">Samples</a><a href="#faq">FAQ</a><a href="#contact">Quote</a></nav></div></header>
+<div class="hero" id="top"><div class="w">
+<h1>Village maps in <em>AutoCAD, Shapefile</em> and Google Earth</h1>
+<p>Bhu Naksha PDFs turned into georeferenced, editable maps with khasra numbers and area tables, with khasra boundaries placed on satellite imagery. Based in Bhopal, maps available for 13 states.</p>
+<a class="btn" href="#contact">Get a quote</a><a class="btn o" href="#samples">Free samples</a>
+<div class="stats"><div><b data-to="13">0</b><span>States</span></div><div><b data-to="5">0</b><span>File formats</span></div><div><b data-to="1">0</b><span>Village minimum</span></div><div><b data-to="6">0</b><span>Services</span></div></div>
 </div></div>
 
-<section id="services"><div class="w">
-<h2>What we do</h2><p class="sub">One village, a project area or a whole tehsil. No minimum order.</p>
+<section id="services"><div class="w rv"><h2>What we do</h2><p class="sub">One village, a project area or a whole tehsil.</p>
 <div class="g">
-<div class="c"><h3>Village map to AutoCAD (DWG)</h3><p>Every khasra as a closed polygon with its number, in separate layers, in real coordinates.</p></div>
-<div class="c"><h3>Shapefile and KML</h3><p>SHP for QGIS and ArcGIS with an attribute table. KML to open on your phone in Google Earth.</p></div>
-<div class="c"><h3>Khasra map on satellite image</h3><p>Boundary, side dimensions and total area shown on satellite imagery, in JPG or PDF.</p></div>
-<div class="c"><h3>Khasra list in Excel</h3><p>Khasra number and area in hectare, acre or bigha for the whole village.</p></div>
-<div class="c"><h3>Land surveys</h3><p>DGPS, Total Station, contour and drone surveys, and boundary demarcation, delivered in the same formats.</p></div>
-<div class="c"><h3>Project support</h3><p>Land parcel maps for solar, wind, highway, land acquisition and plot or colony development.</p></div>
-</div>
-<p style="margin-top:16px"><span class="tag">DWG</span><span class="tag">SHP</span><span class="tag">KML</span><span class="tag">Excel</span><span class="tag">PDF</span></p>
-</div></section>
-
-<section id="states"><div class="w"><h2>Maps available in 13 states</h2><p class="sub">Tell us the village and we will confirm availability before you pay.</p><p><span class="tag">Madhya Pradesh</span><span class="tag">Rajasthan</span><span class="tag">Uttar Pradesh</span><span class="tag">Punjab</span><span class="tag">Haryana</span><span class="tag">Uttarakhand</span><span class="tag">Himachal Pradesh</span><span class="tag">Bihar</span><span class="tag">Jharkhand</span><span class="tag">Odisha</span><span class="tag">Chhattisgarh</span><span class="tag">Maharashtra</span><span class="tag">Karnataka</span><span class="tag">Andhra Pradesh</span></p></div></section>
-
-<section id="how" style="background:var(--card)"><div class="w">
-<h2>How it works</h2><p class="sub">Four simple steps.</p>
-<ol class="steps">
-<li><b>Send your details.</b> Village, tehsil, district and the format you need. A list of villages is fine too.</li>
-<li><b>Get a quote.</b> We confirm availability, price and delivery time.</li>
-<li><b>Confirm the order.</b> Work starts after your confirmation and advance.</li>
-<li><b>Receive your files.</b> A Google Drive link on WhatsApp or email, folder by folder.</li>
-</ol>
-</div></section>
-
-<section><div class="w">
-<h2>Good to know</h2>
-<div class="g">
-<div class="c"><h3>Not a legal survey</h3><p>Maps are based on Bhu Naksha records and are approximate. For legal boundaries, use tehsil demarcation or a DGPS survey.</p></div>
-<div class="c"><h3>Works on your software</h3><p>AutoCAD, BricsCAD, QGIS, ArcGIS and Google Earth. Older DWG versions on request.</p></div>
+<div class="c"><div class="ic">📐</div><h3>Village map to AutoCAD (DWG)</h3><p>Every khasra as a closed polygon with its number, in layers, in real coordinates.</p></div>
+<div class="c"><div class="ic">🌐</div><h3>Shapefile and KML</h3><p>SHP for QGIS and ArcGIS. KML to open on your phone in Google Earth.</p></div>
+<div class="c"><div class="ic">🛰️</div><h3>Khasra map on satellite image</h3><p>Boundary, side dimensions and total area on satellite imagery, as JPG or PDF.</p></div>
+<div class="c"><div class="ic">📊</div><h3>Khasra list in Excel</h3><p>Khasra number and area in hectare, acre or bigha for the whole village.</p></div>
+<div class="c"><div class="ic">📍</div><h3>Land surveys</h3><p>DGPS, Total Station, contour and drone surveys, and boundary demarcation.</p></div>
+<div class="c"><div class="ic">🏗️</div><h3>Project support</h3><p>Parcel maps for solar, wind, highway, land acquisition and colony development.</p></div>
 </div></div></section>
 
-<section id="faq"><div class="w">
-<h2>Questions we get</h2>
-<details><summary>What will I receive?</summary><p>Georeferenced village maps where each khasra is a polygon with its number, plus an Excel area list. KML, SHP and satellite versions are available on request.</p></details>
-<details><summary>Can I order a single khasra or village?</summary><p>Yes. You can order one khasra, one village or many villages.</p></details>
-<details><summary>How accurate are the maps?</summary><p>They follow the official Bhu Naksha and are suitable for planning, land checks and layouts. They are not a replacement for a legal survey.</p></details>
-<details><summary>How long does delivery take?</summary><p>It depends on the number of villages. The delivery time is confirmed in your quote.</p></details>
-<details><summary>Which areas do you cover?</summary><p>Madhya Pradesh, Rajasthan, Uttar Pradesh, Punjab, Haryana, Uttarakhand, Himachal Pradesh, Bihar, Jharkhand, Odisha, Chhattisgarh, Maharashtra, Karnataka and Andhra Pradesh. Write to us for other states.</p></details>
-</div></section>
+<section id="demo" style="background:var(--card)"><div class="w rv"><h2>See the difference</h2><p class="sub">Drag the slider: plain satellite on the left, khasra map on the right. (Illustration only.)</p>
+<div class="cmp" id="cmp">
+<svg viewBox="0 0 400 240" preserveAspectRatio="none"><defs><pattern id="sp" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#4d6b34"/><circle cx="2" cy="3" r="1" fill="#5b7c3d"/></pattern></defs>
+<rect width="400" height="240" fill="url(#sp)"/><path d="M0 120L400 90" stroke="#b9a77a" stroke-width="8"/><rect x="30" y="20" width="130" height="80" fill="#8a7b4a" opacity=".7"/><rect x="200" y="140" width="150" height="80" fill="#6f8f45" opacity=".8"/><rect x="40" y="150" width="120" height="70" fill="#9c8b58" opacity=".6"/><rect x="230" y="20" width="130" height="55" fill="#7a9a4a" opacity=".7"/></svg>
+<svg id="ov" viewBox="0 0 400 240" preserveAspectRatio="none"><rect width="400" height="240" fill="url(#sp)"/><path d="M0 120L400 90" stroke="#b9a77a" stroke-width="8"/><rect x="30" y="20" width="130" height="80" fill="#8a7b4a" opacity=".7"/><rect x="200" y="140" width="150" height="80" fill="#6f8f45" opacity=".8"/><rect x="40" y="150" width="120" height="70" fill="#9c8b58" opacity=".6"/><rect x="230" y="20" width="130" height="55" fill="#7a9a4a" opacity=".7"/>
+<g fill="rgba(255,235,59,.12)" stroke="#ffeb3b" stroke-width="2"><rect x="30" y="20" width="130" height="80"/><rect x="200" y="140" width="150" height="80"/><rect x="40" y="150" width="120" height="70"/><rect x="230" y="20" width="130" height="55"/></g>
+<g fill="#fff" font-size="11" font-family="sans-serif" font-weight="700"><text x="50" y="58">112 · 0.84 ha</text><text x="228" y="185">57 · 1.12 ha</text><text x="58" y="190">63 · 0.52 ha</text><text x="250" y="52">8 · 0.41 ha</text><text x="70" y="14">130 m</text><text x="262" y="236">150 m</text></g></svg>
+<span class="lb" style="left:8px">Satellite</span><span class="lb" style="right:8px">Khasra map</span><div class="hd" id="hd"></div><input type="range" id="rg" min="0" max="100" value="50" aria-label="Compare slider"></div>
+<p style="margin-top:16px"><a class="btn" href="#contact">Get this for your village</a></p></div></section>
 
-<section id="contact" style="background:var(--card)"><div class="w">
-<h2>Get a quote</h2><p class="sub">Fill this in and it opens on WhatsApp, ready to send.</p>
+<section id="formats"><div class="w rv"><h2>What you receive</h2><p class="sub">Tap a format.</p>
+<div class="tabs" id="tb"><button class="on" data-k="dwg">DWG</button><button data-k="shp">SHP</button><button data-k="kml">KML</button><button data-k="xls">Excel</button><button data-k="pdf">PDF</button></div>
+<div id="tp"></div></div></section>
+
+<section id="samples" style="background:var(--card)"><div class="w rv"><h2>Free samples</h2><p class="sub">Check the quality before you order.</p>
+<div class="dl">
+<div class="c"><div class="ic">📄</div><h3>Sample PDF map</h3><p>Village map with khasra numbers and area.</p><a class="btn" href="samples/sample-village.pdf" download>Download PDF</a></div>
+<div class="c"><div class="ic">📐</div><h3>Sample DWG file</h3><p>Layered AutoCAD file, real coordinates.</p><a class="btn" href="samples/sample-village.dwg" download>Download DWG</a></div>
+</div></div></section>
+
+<section><div class="w rv"><h2>How it works</h2><p class="sub">Four simple steps.</p>
+<ol class="steps"><li><b>Send details.</b> State, district, tehsil, village and the format you need.</li><li><b>Get a quote.</b> Price and delivery time are confirmed first.</li><li><b>Confirm the order.</b> Work starts after your confirmation and advance.</li><li><b>Receive files.</b> Google Drive link on WhatsApp or email.</li></ol></div></section>
+
+<section style="background:var(--card)"><div class="w rv"><h2>Maps available in 13 states</h2><p><span class="tag">Madhya Pradesh</span><span class="tag">Rajasthan</span><span class="tag">Uttar Pradesh</span><span class="tag">Punjab</span><span class="tag">Haryana</span><span class="tag">Uttarakhand</span><span class="tag">Himachal Pradesh</span><span class="tag">Bihar</span><span class="tag">Jharkhand</span><span class="tag">Odisha</span><span class="tag">Chhattisgarh</span><span class="tag">Maharashtra</span><span class="tag">Karnataka</span><span class="tag">Andhra Pradesh</span></p>
+<p class="note">Maps are based on Bhu Naksha records and are approximate. They are not a legal survey. For legal boundaries use tehsil demarcation or a DGPS survey.</p></div></section>
+
+<section id="faq"><div class="w rv"><h2>Questions we get</h2>
+<details><summary>What will I receive?</summary><p>Georeferenced village maps where each khasra is a polygon with its number, plus an Excel area list. KML, SHP and satellite versions on request.</p></details>
+<details><summary>Can I order a single khasra or village?</summary><p>Yes, one khasra, one village or many villages.</p></details>
+<details><summary>How accurate are the maps?</summary><p>They follow the official Bhu Naksha and suit planning, land checks and layouts. They are not a replacement for a legal survey.</p></details>
+<details><summary>How long does delivery take?</summary><p>It depends on the number of villages and is confirmed in your quote.</p></details>
+<details><summary>Which areas do you cover?</summary><p>Madhya Pradesh, Rajasthan, Uttar Pradesh, Punjab, Haryana, Uttarakhand, Himachal Pradesh, Bihar, Jharkhand, Odisha, Chhattisgarh, Maharashtra, Karnataka and Andhra Pradesh. Write to us for other states.</p></details></div></section>
+
+<section id="contact" style="background:var(--card)"><div class="w rv"><h2>Get a quote</h2><p class="sub">It opens on WhatsApp, ready to send.</p>
 <form id="f">
 <label>Your name<input id="n" required></label>
 <label>Service<select id="s"><option>Village map to AutoCAD (DWG)</option><option>Satellite image khasra map</option><option>Shapefile / KML</option><option>Land survey (DGPS / Total Station / Drone)</option><option>Other</option></select></label>
 <label>State<select id="st"><option>Madhya Pradesh</option><option>Rajasthan</option><option>Uttar Pradesh</option><option>Punjab</option><option>Haryana</option><option>Uttarakhand</option><option>Himachal Pradesh</option><option>Bihar</option><option>Jharkhand</option><option>Odisha</option><option>Chhattisgarh</option><option>Maharashtra</option><option>Karnataka</option><option>Andhra Pradesh</option><option>Other</option></select></label>
 <label>Village, tehsil, district<input id="v" placeholder="e.g. Village, Huzur, Bhopal" required></label>
-<div class="fm"><b style="font-size:14px">Formats</b><br><label><input type="checkbox" value="DWG" checked>DWG</label><label><input type="checkbox" value="SHP">SHP</label><label><input type="checkbox" value="KML">KML</label><label><input type="checkbox" value="Excel">Excel</label><label><input type="checkbox" value="PDF">PDF</label></div>
+<div><b style="font-size:14px">Formats</b><div class="ch" id="ch"><span class="on">DWG</span><span>SHP</span><span>KML</span><span>Excel</span><span>PDF</span></div></div>
 <label>Details (optional)<textarea id="m" rows="3"></textarea></label>
 <button class="btn" type="submit">Send on WhatsApp</button>
-<span class="note"><b>Call / WhatsApp:</b> <a id="tel" href="#" style="color:var(--accent)">8319479632</a><br><b>Email:</b> <a href="mailto:adconsts@gmail.com" style="color:var(--accent)">adconsts@gmail.com</a><br><b>Address:</b> S-1 Maya Enclave, Nabibagh, Berasia Road, Bhopal, Madhya Pradesh</span>
-</form>
-</div></section>
-
+<span class="note"><b>Call / WhatsApp:</b> <a href="tel:+918319479632" style="color:var(--ac)">8319479632</a><br><b>Email:</b> <a href="mailto:adconsts@gmail.com" style="color:var(--ac)">adconsts@gmail.com</a><br><b>Address:</b> S-1 Maya Enclave, Nabibagh, Berasia Road, Bhopal, Madhya Pradesh</span>
+</form></div></section>
 <footer><div class="w">Adarsh Construction Services &amp; Land Surveyors, S-1 Maya Enclave, Nabibagh, Berasia Road, Bhopal, Madhya Pradesh · 8319479632 · adconsts@gmail.com<br>© 2026. Maps are prepared from public land records for planning and reference and are not a legal survey or title document.</div></footer>
-
+<div class="fab"><a class="t" href="tel:+918319479632" aria-label="Call">📞</a><a href="https://wa.me/918319479632" aria-label="WhatsApp">💬</a></div>
 <script>
-var PHONE="918319479632";
-document.getElementById("tel").href="tel:+"+PHONE;
-document.getElementById("f").addEventListener("submit",function(e){
-e.preventDefault();
-var fm=[].map.call(document.querySelectorAll(".fm input:checked"),function(i){return i.value}).join(", ");
-var t="Hello, I need a quote.\nName: "+n.value+"\nService: "+s.value+"\nState: "+st.value+"\nVillage/Tehsil/District: "+v.value+"\nFormats: "+(fm||"-")+"\nDetails: "+(m.value||"-");
-window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(t),"_blank");
-});
-</script>
-</body>
-</html>
+var PH="918319479632",$=function(i){return document.getElementById(i)};
+var T={dwg:["AutoCAD (DWG)","Every khasra is a closed polygon with its number. Separate layers for boundary, numbers, roads and drains, in real coordinates. Older DWG versions on request."],shp:["Shapefile (SHP)","For QGIS and ArcGIS. Attribute table with khasra number and area for every parcel."],kml:["Google Earth (KML)","Open the khasra boundaries on your phone or laptop, over satellite imagery, and visit the site with the map."],xls:["Excel list","Khasra-wise area in hectare, acre or bigha, sorted and ready for your land team."],pdf:["PDF / image map","Print-ready map with khasra numbers, or the boundary with dimensions and area on satellite imagery."]};
+function tab(k){$("tp").innerHTML="<h3 style='margin:0 0 6px'>"+T[k][0]+"</h3><p style='margin:0;color:var(--muted)'>"+T[k][1]+"</p>"}
+tab("dwg");
+document.querySelectorAll("#tb button").forEach(function(b){b.onclick=function(){document.querySelectorAll("#tb button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");tab(b.dataset.k)}});
+$("rg").oninput=function(){$("ov").style.clipPath="inset(0 0 0 "+this.value+"%)";$("hd").style.left=this.value+"%"};
+document.querySelectorAll("#ch span").forEach(function(s){s.onclick=function(){s.classList.toggle("on")}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+document.querySelectorAll("[data-to]").forEach(function(b){var t=+b.dataset.to,i=0,h=setInterval(function(){i++;b.textContent=Math.round(t*i/25);if(i>=25)clearInterval(h)},40)});
+var secs=[].slice.call(document.querySelectorAll("section[id]")),lk=document.querySelectorAll("#nv a");
+addEventListener("scroll",function(){var c="";secs.forEach(function(s){if(s.getBoundingClientRect().top<120)c=s.id});lk.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+c)})},{passive:true});
+$("f").addEventListener("submit",function(e){e.preventDefault();
+var fm=[].map.call(document.querySelectorAll("#ch .on"),function(i){return i.textContent}).join(", ");
+var t="Hello, I need a quote.\nName: "+$("n").value+"\nService: "+$("s").value+"\nState: "+$("st").value+"\nVillage/Tehsil/District: "+$("v").value+"\nFormats: "+(fm||"-")+"\nDetails: "+($("m").value||"-");
+window.open("https://wa.me/"+PH+"?text="+encodeURIComponent(t),"_blank")});
+</script></body></html>
