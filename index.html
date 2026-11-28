@@ -40,7 +40,7 @@ section{padding:40px 0}h2{font-size:25px;margin:0 0 6px}.sub{color:var(--muted);
 .tag{display:inline-block;background:var(--ac2);color:var(--ac);border-radius:6px;padding:3px 10px;font-size:13px;font-weight:600;margin:0 6px 6px 0}
 .cmp{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:5/3;user-select:none;background:#3a5a2e}
 .cmp svg{position:absolute;inset:0;width:100%;height:100%}
-#ov{clip-path:inset(0 0 0 50%)}
+.ovl{clip-path:inset(0 0 0 50%)}.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hd{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;pointer-events:none}
 .hd:after{content:"\2194";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;color:#000;text-align:center;line-height:34px;font-weight:700}
 .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
@@ -68,7 +68,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 .fab a.t{background:var(--ac)}
 @media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
-<header><div class="w"><a class="brand" href="#top"><img src="images/logo.png" alt="Adarsh logo" onerror="this.style.display='none'"><span>Adarsh Land Surveyors</span></a>
+<header><div class="w"><a class="brand" href="#top"><img src="logo.png" alt="Adarsh logo" onerror="this.style.display='none'"><span>Adarsh Land Surveyors</span></a>
 <nav id="nv"><a href="#services">Services</a><a href="#demo">Demo</a><a href="#formats">Formats</a><a href="#samples">Samples</a><a href="#faq">FAQ</a><a href="#contact">Quote</a></nav></div></header>
 <div class="hero" id="top"><div class="w">
 <h1>Village maps in <em>AutoCAD, Shapefile</em> and Google Earth</h1>
@@ -91,10 +91,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 <div class="cmp" id="cmp">
 <svg viewBox="0 0 400 240" preserveAspectRatio="none"><defs><pattern id="sp" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#4d6b34"/><circle cx="2" cy="3" r="1" fill="#5b7c3d"/></pattern></defs>
 <rect width="400" height="240" fill="url(#sp)"/><path d="M0 120L400 90" stroke="#b9a77a" stroke-width="8"/><rect x="30" y="20" width="130" height="80" fill="#8a7b4a" opacity=".7"/><rect x="200" y="140" width="150" height="80" fill="#6f8f45" opacity=".8"/><rect x="40" y="150" width="120" height="70" fill="#9c8b58" opacity=".6"/><rect x="230" y="20" width="130" height="55" fill="#7a9a4a" opacity=".7"/></svg>
-<svg id="ov" viewBox="0 0 400 240" preserveAspectRatio="none"><rect width="400" height="240" fill="url(#sp)"/><path d="M0 120L400 90" stroke="#b9a77a" stroke-width="8"/><rect x="30" y="20" width="130" height="80" fill="#8a7b4a" opacity=".7"/><rect x="200" y="140" width="150" height="80" fill="#6f8f45" opacity=".8"/><rect x="40" y="150" width="120" height="70" fill="#9c8b58" opacity=".6"/><rect x="230" y="20" width="130" height="55" fill="#7a9a4a" opacity=".7"/>
+<img src="before.jpg" alt="Satellite view" onerror="this.remove()"><svg id="ov" class="ovl" viewBox="0 0 400 240" preserveAspectRatio="none"><rect width="400" height="240" fill="url(#sp)"/><path d="M0 120L400 90" stroke="#b9a77a" stroke-width="8"/><rect x="30" y="20" width="130" height="80" fill="#8a7b4a" opacity=".7"/><rect x="200" y="140" width="150" height="80" fill="#6f8f45" opacity=".8"/><rect x="40" y="150" width="120" height="70" fill="#9c8b58" opacity=".6"/><rect x="230" y="20" width="130" height="55" fill="#7a9a4a" opacity=".7"/>
 <g fill="rgba(255,235,59,.12)" stroke="#ffeb3b" stroke-width="2"><rect x="30" y="20" width="130" height="80"/><rect x="200" y="140" width="150" height="80"/><rect x="40" y="150" width="120" height="70"/><rect x="230" y="20" width="130" height="55"/></g>
 <g fill="#fff" font-size="11" font-family="sans-serif" font-weight="700"><text x="50" y="58">112 · 0.84 ha</text><text x="228" y="185">57 · 1.12 ha</text><text x="58" y="190">63 · 0.52 ha</text><text x="250" y="52">8 · 0.41 ha</text><text x="70" y="14">130 m</text><text x="262" y="236">150 m</text></g></svg>
-<span class="lb" style="left:8px">Satellite</span><span class="lb" style="right:8px">Khasra map</span><div class="hd" id="hd"></div><input type="range" id="rg" min="0" max="100" value="50" aria-label="Compare slider"></div>
+<img class="ovl" src="after.jpg" alt="Khasra map on satellite" onerror="this.remove()"><span class="lb" style="left:8px">Satellite</span><span class="lb" style="right:8px">Khasra map</span><div class="hd" id="hd"></div><input type="range" id="rg" min="0" max="100" value="50" aria-label="Compare slider"></div>
 <p style="margin-top:16px"><a class="btn" href="#contact">Get this for your village</a></p></div></section>
 
 <section id="formats"><div class="w rv"><h2>What you receive</h2><p class="sub">Tap a format.</p>
@@ -103,8 +103,8 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 
 <section id="samples" style="background:var(--card)"><div class="w rv"><h2>Free samples</h2><p class="sub">Check the quality before you order.</p>
 <div class="dl">
-<div class="c"><div class="ic">📄</div><h3>Sample PDF map</h3><p>Village map with khasra numbers and area.</p><a class="btn" href="samples/sample-village.pdf" download>Download PDF</a></div>
-<div class="c"><div class="ic">📐</div><h3>Sample DWG file</h3><p>Layered AutoCAD file, real coordinates.</p><a class="btn" href="samples/sample-village.dwg" download>Download DWG</a></div>
+<div class="c"><div class="ic">📄</div><h3>Sample PDF map</h3><p>Village map with khasra numbers and area.</p><a class="btn" href="sample-village.pdf" download>Download PDF</a></div>
+<div class="c"><div class="ic">📐</div><h3>Sample DWG file</h3><p>Layered AutoCAD file, real coordinates.</p><a class="btn" href="sample-village.dwg" download>Download DWG</a></div>
 </div></div></section>
 
 <section><div class="w rv"><h2>How it works</h2><p class="sub">Four simple steps.</p>
@@ -139,7 +139,7 @@ var T={dwg:["AutoCAD (DWG)","Every khasra is a closed polygon with its number. S
 function tab(k){$("tp").innerHTML="<h3 style='margin:0 0 6px'>"+T[k][0]+"</h3><p style='margin:0;color:var(--muted)'>"+T[k][1]+"</p>"}
 tab("dwg");
 document.querySelectorAll("#tb button").forEach(function(b){b.onclick=function(){document.querySelectorAll("#tb button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");tab(b.dataset.k)}});
-$("rg").oninput=function(){$("ov").style.clipPath="inset(0 0 0 "+this.value+"%)";$("hd").style.left=this.value+"%"};
+$("rg").oninput=function(){var v=this.value;document.querySelectorAll(".ovl").forEach(function(e){e.style.clipPath="inset(0 0 0 "+v+"%)"});$("hd").style.left=this.value+"%"};
 document.querySelectorAll("#ch span").forEach(function(s){s.onclick=function(){s.classList.toggle("on")}});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
