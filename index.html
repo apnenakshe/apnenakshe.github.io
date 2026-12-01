@@ -66,10 +66,11 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 .fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:grid;gap:8px;z-index:9}
 .fab a{width:48px;height:48px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;text-decoration:none;font-size:22px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
 .fab a.t{background:var(--ac)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;cursor:zoom-in;transition:transform .2s}.gal img:hover{transform:scale(1.03)}#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:20}#lb img{max-width:94%;max-height:88%;border-radius:8px}#lb b{position:absolute;top:14px;right:20px;color:#fff;font-size:34px;cursor:pointer}
 @media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
 <header><div class="w"><a class="brand" href="#top"><img src="logo.png" alt="Adarsh logo" onerror="this.style.display='none'"><span>Adarsh Land Surveyors</span></a>
-<nav id="nv"><a href="#services">Services</a><a href="#demo">Demo</a><a href="#formats">Formats</a><a href="#samples">Samples</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Quote</a></nav></div></header>
+<nav id="nv"><a href="#services">Services</a><a href="#demo">Demo</a><a href="#formats">Formats</a><a href="#samples">Samples</a><a href="#gallery" id="gl" style="display:none">Gallery</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Quote</a></nav></div></header>
 <div class="hero" id="top"><div class="w">
 <h1>Village maps in <em>AutoCAD, Shapefile</em> and Google Earth</h1>
 <p>Bhu Naksha PDFs turned into georeferenced, editable maps with khasra numbers and area tables, with khasra boundaries placed on satellite imagery. Based in Bhopal, maps available for 13 states.</p>
@@ -106,6 +107,8 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 <div class="c"><div class="ic">📄</div><h3>Sample PDF map</h3><p>Village map with khasra numbers and area.</p><a class="btn" href="sample-village.pdf" download>Download PDF</a></div>
 <div class="c"><div class="ic">📐</div><h3>Sample DWG file</h3><p>Layered AutoCAD file, real coordinates.</p><a class="btn" href="sample-village.dwg" download>Download DWG</a></div>
 </div></div></section>
+
+<section id="gallery" style="display:none"><div class="w rv"><h2>Photo gallery</h2><p class="sub">Our field work and sample maps. Tap a photo to enlarge.</p><div class="gal" id="gal"></div></div></section>
 
 <section><div class="w rv"><h2>How it works</h2><p class="sub">Four simple steps.</p>
 <ol class="steps"><li><b>Send details.</b> State, district, tehsil, village and the format you need.</li><li><b>Get a quote.</b> Price and delivery time are confirmed first.</li><li><b>Confirm the order.</b> Work starts after your confirmation and advance.</li><li><b>Receive files.</b> Google Drive link on WhatsApp or email.</li></ol></div></section>
@@ -146,6 +149,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 </form></div></section>
 <section><div class="w rv"><h2>Visit our office</h2><p class="sub">S-1 Maya Enclave, Nabibagh, Berasia Road, Bhopal, Madhya Pradesh</p><iframe title="Office location" style="width:100%;height:280px;border:0;border-radius:12px" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d511.87605672288396!2d77.40509515654277!3d23.309361082278464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjPCsDE4JzMzLjYiTiA3N8KwMjQnMTguOSJF!5e1!3m2!1sen!2sin!4v1796044148819!5m2!1sen!2sin" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p style="margin-top:12px"><a class="btn" href="https://maps.app.goo.gl/9WgFAvcLTjV5DrLRA?g_st=ic" target="_blank" rel="noopener">Open in Google Maps</a></p></div></section>
 <footer><div class="w"><p><a href="https://youtube.com/@adarshconstructionservices413" style="color:var(--ac)">YouTube</a> · <a href="https://www.instagram.com/adarshlandsurveyors" style="color:var(--ac)">Instagram</a> · <a href="https://www.facebook.com/share/1EvtxjzZF4/" style="color:var(--ac)">Facebook</a> · <a href="https://adarshconstructionservices.blogspot.com/" style="color:var(--ac)">Blog</a></p>Adarsh Construction Services &amp; Land Surveyors, S-1 Maya Enclave, Nabibagh, Berasia Road, Bhopal, Madhya Pradesh · 8319479632 · adconsts@gmail.com<br>© 2026. Maps are prepared from public land records for planning and reference and are not a legal survey or title document.</div></footer>
+<div id="lb"><b>&times;</b><img alt=""></div>
 <div class="fab"><a class="t" href="tel:+918319479632" aria-label="Call">📞</a><a href="https://wa.me/918319479632" aria-label="WhatsApp">💬</a></div>
 <script>
 var PH="918319479632",$=function(i){return document.getElementById(i)};
@@ -164,4 +168,8 @@ $("f").addEventListener("submit",function(e){e.preventDefault();
 var fm=[].map.call(document.querySelectorAll("#ch .on"),function(i){return i.textContent}).join(", ");
 var t="Hello, I need a quote.\nName: "+$("n").value+"\nService: "+$("s").value+"\nState: "+$("st").value+"\nVillage/Tehsil/District: "+$("v").value+"\nFormats: "+(fm||"-")+"\nDetails: "+($("m").value||"-");
 window.open("https://wa.me/"+PH+"?text="+encodeURIComponent(t),"_blank")});
+(function(){var ex=["jpg","jpeg","png","webp"],g=$("gal");
+function add(i,k){var im=new Image();im.onload=function(){im.alt="Work photo "+i;im.loading="lazy";im.style.order=i;g.appendChild(im);$("gallery").style.display="";$("gl").style.display="";im.onclick=function(){$("lb").style.display="flex";$("lb").querySelector("img").src=im.src}};im.onerror=function(){if(k+1<ex.length)add(i,k+1)};im.src="gallery"+i+"."+ex[k]}
+for(var i=1;i<=20;i++)add(i,0);
+$("lb").onclick=function(){this.style.display="none"}})();
 </script></body></html>
