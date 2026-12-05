@@ -67,10 +67,11 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 .fab a{width:48px;height:48px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;text-decoration:none;font-size:22px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
 .fab a.t{background:var(--ac)}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;cursor:zoom-in;transition:transform .2s}.gal img:hover{transform:scale(1.03)}#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:20}#lb img{max-width:94%;max-height:88%;border-radius:8px}#lb b{position:absolute;top:14px;right:20px;color:#fff;font-size:34px;cursor:pointer}
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.vd{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;cursor:pointer}.vd img,.vd iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.vd:after{content:"\25B6";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;line-height:60px;text-align:center;border-radius:50%;background:rgba(220,0,0,.9);color:#fff;font-size:24px}.vd.pl:after{display:none}
 @media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
 </style></head><body>
 <header><div class="w"><a class="brand" href="#top"><img src="logo.png" alt="Adarsh logo" onerror="this.style.display='none'"><span>Adarsh Land Surveyors</span></a>
-<nav id="nv"><a href="#services">Services</a><a href="#demo">Demo</a><a href="#formats">Formats</a><a href="#samples">Samples</a><a href="#gallery" id="gl" style="display:none">Gallery</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Quote</a></nav></div></header>
+<nav id="nv"><a href="#services">Services</a><a href="#demo">Demo</a><a href="#formats">Formats</a><a href="#samples">Samples</a><a href="#videos" id="vl" style="display:none">Videos</a><a href="#gallery" id="gl" style="display:none">Gallery</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Quote</a></nav></div></header>
 <div class="hero" id="top"><div class="w">
 <h1>Village maps in <em>AutoCAD, Shapefile</em> and Google Earth</h1>
 <p>Bhu Naksha PDFs turned into georeferenced, editable maps with khasra numbers and area tables, with khasra boundaries placed on satellite imagery. Based in Bhopal, maps available for 13 states.</p>
@@ -107,6 +108,8 @@ footer{border-top:1px solid var(--line);padding:24px 0 80px;color:var(--muted);f
 <div class="c"><div class="ic">📄</div><h3>Sample PDF map</h3><p>Village map with khasra numbers and area.</p><a class="btn" href="sample-village.pdf" download>Download PDF</a></div>
 <div class="c"><div class="ic">📐</div><h3>Sample DWG file</h3><p>Layered AutoCAD file, real coordinates.</p><a class="btn" href="sample-village.dwg" download>Download DWG</a></div>
 </div></div></section>
+
+<section id="videos" style="display:none"><div class="w rv"><h2>Watch our videos</h2><p class="sub">Tap a video to play it right here.</p><div class="vg" id="vg"></div><p style="margin-top:14px"><a class="btn" href="https://youtube.com/@adarshconstructionservices413" target="_blank" rel="noopener">Visit our YouTube channel</a></p></div></section>
 
 <section id="gallery" style="display:none"><div class="w rv"><h2>Photo gallery</h2><p class="sub">Our field work and sample maps. Tap a photo to enlarge.</p><div class="gal" id="gal"></div></div></section>
 
@@ -168,6 +171,8 @@ $("f").addEventListener("submit",function(e){e.preventDefault();
 var fm=[].map.call(document.querySelectorAll("#ch .on"),function(i){return i.textContent}).join(", ");
 var t="Hello, I need a quote.\nName: "+$("n").value+"\nService: "+$("s").value+"\nState: "+$("st").value+"\nVillage/Tehsil/District: "+$("v").value+"\nFormats: "+(fm||"-")+"\nDetails: "+($("m").value||"-");
 window.open("https://wa.me/"+PH+"?text="+encodeURIComponent(t),"_blank")});
+var VIDS=["yvPM-uap2CM","U1l1H-xw6Rg"]; /* YouTube video IDs yahan daalo, jaise ["abc123XYZ_-","def456UVW_-"] */
+(function(){var c=$("vg");VIDS.forEach(function(id){var d=document.createElement("div");d.className="vd";var i=new Image();i.src="https://i.ytimg.com/vi/"+id+"/hqdefault.jpg";i.alt="Video";d.appendChild(i);d.onclick=function(){d.className="vd pl";d.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'};c.appendChild(d)});if(VIDS.length){$("videos").style.display="";$("vl").style.display=""}})();
 (function(){var ex=["jpg","jpeg","png","webp"],g=$("gal");
 function add(i,k){var im=new Image();im.onload=function(){im.alt="Work photo "+i;im.loading="lazy";im.style.order=i;g.appendChild(im);$("gallery").style.display="";$("gl").style.display="";im.onclick=function(){$("lb").style.display="flex";$("lb").querySelector("img").src=im.src}};im.onerror=function(){if(k+1<ex.length)add(i,k+1)};im.src="gallery"+i+"."+ex[k]}
 for(var i=1;i<=20;i++)add(i,0);
